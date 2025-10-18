@@ -1,0 +1,7 @@
+Estructura: if
+(condición a evaluar): el condicional solo acepta dos valores que son true o false/verdadero o falso
+estos valores pueden ser el resultado de cualquier tipo de operacion.
+
+las operaciones pueden ser matematicas,relacionales o logicas 
+
+solo si son verdaderas se ejecuta la linea de codigo
